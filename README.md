@@ -33,15 +33,17 @@ IEEE Access, 2026 · First Author
 
 [Repository](https://github.com/jangjangtae/coverageguidedexploration)
 
-### World-Model-Based Policy Reuse and Adaptation for Automated Game Testing (FATE)
-**Craftax · DreamerV3 · World Models · Reinforcement Learning**  
-Ongoing Research
+### Temporal-Excess Adaptation (TEA) — Gameplay Policy & World-Model Reuse
+**Craftax · DreamerV3 · World Models · Policy Adaptation**  
+Ongoing Research · Manuscript draft in progress
 
-- Investigates how pretrained gameplay policies and world models can be reused for automated game testing.
-- Develops a test-oriented policy adaptation method using auxiliary rewards derived from temporal changes in frozen reference world-model surprise.
-- Evaluates how additional adaptation, reward design, and reference selection affect gameplay performance and fault exposure.
-- Examines the effectiveness and limitations of policy adaptation through controlled experiments.
-- **Implementation and experimental code are currently private.**
+- Studies how a gameplay-trained policy and a frozen clean-reference world model can be reused for test-oriented adaptation.
+- Implements TEA, an auxiliary reward based on clean-calibrated positive temporal increases in latent transition surprise, without fault labels in the training reward.
+- Empirically examines reward allocation, task performance, measured behavior breadth, and wrapper-recorded fault-operator exposure across test conditions.
+- Analyzes why changes in gameplay performance and behavior do not necessarily translate into consistent fault exposure, including sensitivity to starting policies and reference settings.
+- **Research is ongoing; results and manuscript are not finalized. Implementation and experimental code remain private.**
+
+[Research overview](https://app.notion.com/p/3eb8622d184b815ea5f5e1dcbfe12996)
 
 ### Overcoming Exploration Stagnation in Reinforcement Learning-Based Automated Game Testing (BEAGT)
 **DQN · ε-greedy · Softmax Exploration · Automated Game Testing**  
@@ -78,7 +80,7 @@ Journal of Digital Contents Society, 2025 · First Author
 
 ### Ongoing Manuscript
 
-- First-author research manuscript on **world-model-based policy reuse and test-oriented adaptation for automated game testing**. Additional experiments and manuscript revisions are in progress; implementation details and code are not publicly disclosed.
+- First-author manuscript in progress on **Temporal-Excess Adaptation (TEA)**: an empirical study of gameplay-policy and frozen world-model reuse for automated game testing. Further experiments and analysis are ongoing; the manuscript is not finalized and implementation code is private.
 
 ## Links
 
