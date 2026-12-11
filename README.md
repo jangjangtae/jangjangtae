@@ -7,6 +7,7 @@ I research reinforcement learning agents for game environments, focusing on **ex
 
 ## Awards & Honors
 
+- **Excellence Award (최우수상)** — Korea Multimedia Society Fall Conference, Nov. 2026 (Co-author)
 - **Outstanding Paper Presentation Award** — Korea Game Society Spring Conference, 2026
 - **Outstanding Paper Award** — Korea Digital Contents Society Summer Conference, 2026
 - **Academic Research Award** — Korea Multimedia Society, Feb. 2025
@@ -35,15 +36,14 @@ IEEE Access, 2026 · First Author
 
 ### Temporal-Excess Adaptation (TEA) — Gameplay Policy & World-Model Reuse
 **Craftax · DreamerV3 · World Models · Policy Adaptation**  
-Ongoing Research · Manuscript draft in progress
+Submitted to IEEE Transactions on Games (Nov. 2026, under review)
 
 - Studies how a gameplay-trained policy and a frozen clean-reference world model can be reused for test-oriented adaptation.
 - Implements TEA, an auxiliary reward based on clean-calibrated positive temporal increases in latent transition surprise, without fault labels in the training reward.
 - Empirically examines reward allocation, task performance, measured behavior breadth, and wrapper-recorded fault-operator exposure across test conditions.
 - Analyzes why changes in gameplay performance and behavior do not necessarily translate into consistent fault exposure, including sensitivity to starting policies and reference settings.
-- **Research is ongoing; results and manuscript are not finalized. Implementation and experimental code remain private.**
 
-[Research overview](https://app.notion.com/p/3eb8622d184b815ea5f5e1dcbfe12996)
+[Repository](https://github.com/jangjangtae/tea) · [Research overview](https://app.notion.com/p/3eb8622d184b815ea5f5e1dcbfe12996)
 
 ### Overcoming Exploration Stagnation in Reinforcement Learning-Based Automated Game Testing (BEAGT)
 **DQN · ε-greedy · Softmax Exploration · Automated Game Testing**  
@@ -77,10 +77,11 @@ Journal of Digital Contents Society, 2025 · First Author
 ### Selected Conference Papers
 
 - **장태현**, 옥수열, 이석환, 김현석, *복합재난 대응 시뮬레이션 확장을 위한 월드 모델 기반 게임 결함 탐지 가능성 분석*, **한국게임학회 춘계 학술발표대회**, 2026. **(First Author · 우수논문 발표상)**
+- *휴머노이드 목표 도달 학습에서 보상 구조에 따른 Hindsight Experience Replay의 샘플 효율성 분석*, **한국멀티미디어학회 추계 학술발표대회**, 2026. **(Co-author · 최우수상)**
 
-### Ongoing Manuscript
+### Under Review
 
-- First-author manuscript in progress on **Temporal-Excess Adaptation (TEA)**: an empirical study of gameplay-policy and frozen world-model reuse for automated game testing. Further experiments and analysis are ongoing; the manuscript is not finalized and implementation code is private.
+- **Tae-Hyeon Jang** et al., *Temporal-Excess Adaptation (TEA)*: an empirical study of gameplay-policy and frozen world-model reuse for automated game testing. Submitted to **IEEE Transactions on Games**, Nov. 2026. **(First Author)** · [Repository](https://github.com/jangjangtae/tea)
 
 ## Links
 
